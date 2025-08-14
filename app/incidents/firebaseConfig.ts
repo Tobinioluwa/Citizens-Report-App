@@ -3,7 +3,7 @@ import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCQtlT_cmWxlOsCgb7KJELS4cXl_DBQPWU",
+  apiKey: "------------------------------",
   authDomain: "citizensapp-a9bd9.firebaseapp.com",
   projectId: "citizensapp-a9bd9",
   storageBucket: "citizensapp-a9bd9.appspot.com",
@@ -17,3 +17,4 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
 export { auth };
+
